@@ -40,4 +40,53 @@ export const landingData = {
     ],
     note: "پیش از انجام معامله، کالا را با دقت بررسی کنید و دربارهٔ شرایط، مبلغ و نحوهٔ تحویل به توافق روشن برسید. مسئولیت انجام معامله بر عهدهٔ طرفین است و این سامانه مسئولیتی در قبال آن نمی‌پذیرد.",
   },
+  categoriesSection: {
+    title: "دسته‌بندی‌های محبوب",
+    subtitle: "وسیله مورد نظرت رو از بین دسته‌های پرطرفدار سریع‌تر پیدا کن",
+    items: [
+      {
+        id: "digital",
+        title: "کالای دیجیتال",
+        count: "۱,۲۴۰ آگهی",
+        slug: "digital",
+        // می‌تونی آیکون یا تصویر دلخواهت رو اینجا تنظیم کنی
+        iconName: "DevicesRounded",
+      },
+      {
+        id: "home",
+        title: "خانه و آشپزخانه",
+        count: "۸۵۰ آگهی",
+        slug: "home-kitchen",
+        iconName: "KitchenRounded",
+      },
+      {
+        id: "vehicles",
+        title: "وسایل نقلیه",
+        count: "۴۳۰ آگهی",
+        slug: "vehicles",
+        iconName: "DirectionsCarRounded",
+      },
+      {
+        id: "fashion",
+        title: "مد و پوشاک",
+        count: "۶۲۰ آگهی",
+        slug: "fashion",
+        iconName: "CheckroomRounded",
+      },
+      {
+        id: "books",
+        title: "کتاب و سرگرمی",
+        count: "۳۱۰ آگهی",
+        slug: "books-hobby",
+        iconName: "MenuBookRounded",
+      },
+      {
+        id: "tools",
+        title: "ابزار و تجهیزات",
+        count: "۱۹۰ آگهی",
+        slug: "tools",
+        iconName: "HandymanRounded",
+      },
+    ],
+  },
 };
