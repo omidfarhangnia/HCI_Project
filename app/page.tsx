@@ -1,4 +1,5 @@
 import Categories from "@/components/Landing/Categories";
+import FeaturedAds from "@/components/Landing/FeaturedAds";
 import Footer from "@/components/Landing/Footer";
 import Header from "@/components/Landing/Header";
 import Hero from "@/components/Landing/Hero";
@@ -10,6 +11,7 @@ export default function Page() {
       <main>
         <Hero />
         <Categories />
+        <FeaturedAds />
       </main>
       <Footer />
     </>
