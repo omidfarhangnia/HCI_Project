@@ -134,4 +134,35 @@ export const landingData = {
       },
     ],
   },
+  howItWorksSection: {
+    title: "دست‌به‌دست چطور کار می‌کند؟",
+    subtitle:
+      "در سه گام ساده، کالای دلخواهت را بخر یا وسایل اضافی‌ات را به پول تبدیل کن",
+    steps: [
+      {
+        id: "step-1",
+        number: "۰۱",
+        title: "آگهی را پیدا کن یا بساز",
+        description:
+          "از بین هزاران آگهی متنوع جستجو کن، یا وسیله‌ات را با چند کلیک و عکس، به شکل رایگان ثبت کن.",
+        iconName: "SearchOutlined",
+      },
+      {
+        id: "step-2",
+        number: "۰۲",
+        title: "گفتگو و توافق در چت",
+        description:
+          "از طریق چت امن سامانه با خریدار یا فروشنده گفتگو کن و سر قیمت به توافق برس.",
+        iconName: "ChatBubbleOutlineRounded",
+      },
+      {
+        id: "step-3",
+        number: "۰۳",
+        title: "معامله امن دست‌به‌دست",
+        description:
+          "کالا را از نزدیک بررسی کن، معامله را نهایی کن و با خیال راحت تحویل بگیر.",
+        iconName: "HandshakeOutlined",
+      },
+    ],
+  },
 };
