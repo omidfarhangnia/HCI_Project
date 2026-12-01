@@ -1,1 +1,19 @@
 @import "tailwindcss";
+
+@theme {
+  --color-primary: #0f172a;
+  --color-primary-light: #1e293b;
+  --color-secondary: #f59e0b;
+  --color-secondary-hover: #d97706;
+  --color-background: #f8fafc;
+  --color-foreground: #334155;
+  --font-vazir: var(--font-vazir), system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-vazir);
+  }
+}
