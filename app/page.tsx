@@ -1,3 +1,15 @@
+import Footer from "@/components/Landing/Footer";
+import Header from "@/components/Landing/Header";
+import Hero from "@/components/Landing/Hero";
+
 export default function Page() {
-  return <div className="bg-secondary">به سامانه دست به دست خوش آمدید</div>;
+  return (
+    <>
+      <Header />
+      <main>
+        <Hero />
+      </main>
+      <Footer />
+    </>
+  );
 }
