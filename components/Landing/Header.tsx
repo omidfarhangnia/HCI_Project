@@ -8,7 +8,7 @@ import Image from "next/image";
 
 const { brand, routes, header } = landingData;
 
-function SearchForm({ className = "" }: { className?: string }) {
+export function SearchForm({ className = "" }: { className?: string }) {
   return (
     <form
       action={routes.search}
