@@ -93,6 +93,25 @@ export default function AdvancedSearchPage() {
       dir="rtl"
       className="min-h-screen bg-slate-50 font-vazir text-slate-950 pb-16"
     >
+      <div className="flex items-center justify-between rounded-2xl border border-slate-200 bg-white p-3 shadow-xs lg:hidden mt-4 mx-4">
+        <button
+          onClick={() => setIsMobileFilterOpen(true)}
+          className="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-amber-500 px-4 py-2 text-xs font-bold text-white shadow-xs transition-colors hover:bg-amber-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500"
+        >
+          <FilterListRoundedIcon fontSize="small" />
+          <span>فیلترهای پیشرفته</span>
+        </button>
+
+        {hasStartedSearching && (
+          <span className="text-xs font-bold text-slate-700">
+            <span className="text-amber-600 font-extrabold">
+              {filteredProducts.length}
+            </span>{" "}
+            آگهی
+          </span>
+        )}
+      </div>
+
       <div className="mx-auto max-w-7xl px-4 pt-6 sm:px-6">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-4">
           <aside className="hidden lg:block lg:col-span-1 space-y-6">
@@ -330,19 +349,34 @@ export default function AdvancedSearchPage() {
       {isMobileFilterOpen && (
         <div className="fixed inset-0 z-50 flex bg-slate-950/60 backdrop-blur-xs lg:hidden">
           <div className="ml-auto flex h-full w-full max-w-xs flex-col bg-white p-6 shadow-xl overflow-y-auto">
-            <div className="flex items-center justify-between border-b border-slate-100 pb-4">
-              <h2 className="text-sm font-extrabold text-slate-900">
-                فیلترهای پیشرفته
-              </h2>
-              <button
-                onClick={() => setIsMobileFilterOpen(false)}
-                className="rounded-lg p-1 text-slate-500 hover:bg-slate-100"
-              >
-                <CloseRoundedIcon fontSize="small" />
-              </button>
+            <div className="flex flex-col pb-4 border-b border-slate-100">
+              <div className="flex items-center justify-between">
+                <div className="flex items-center gap-2">
+                  <h2 className="text-sm font-extrabold text-slate-900">
+                    فیلترها
+                  </h2>
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-2 py-0.5 text-[11px] font-bold text-emerald-700">
+                    <span className="size-1.5 rounded-full bg-emerald-500 animate-pulse" />
+                    اعمال آنی
+                  </span>
+                </div>
+
+                <button
+                  onClick={() => setIsMobileFilterOpen(false)}
+                  className="rounded-lg p-1.5 text-slate-400 hover:bg-slate-100 hover:text-slate-700 transition-colors"
+                  aria-label="بستن فیلترها"
+                >
+                  <CloseRoundedIcon fontSize="small" />
+                </button>
+              </div>
+              <div className="bg-amber-50/60 p-2 border-b border-amber-100/50">
+                <p className="text-[11px] text-amber-800 font-medium">
+                  هر تغییری که ایجاد کنی، خودکار روی لیست آگهی‌ها اعمال می‌شه.
+                </p>
+              </div>
             </div>
 
-            <div className="mt-6 space-y-5">
+            <div className="space-y-5">
               <div className="space-y-1.5">
                 <label className="text-xs font-bold text-slate-700">
                   جستجو در عنوان
@@ -388,7 +422,7 @@ export default function AdvancedSearchPage() {
                   <option value="all">همه وضعیت‌ها</option>
                   <option value="نو">نو</option>
                   <option value="در حد نو">در حد نو</option>
-                  <option value="کار کرده">کار کرده</option>
+                  <option value="کارکرده">کارکرده</option>
                   <option value="نیاز به تعمیر">نیاز به تعمیر</option>
                 </select>
               </div>
@@ -413,15 +447,6 @@ export default function AdvancedSearchPage() {
                   ))}
                 </div>
               </div>
-            </div>
-
-            <div className="mt-auto pt-6 border-t border-slate-100">
-              <button
-                onClick={() => setIsMobileFilterOpen(false)}
-                className="w-full rounded-xl bg-amber-500 py-3 text-xs font-bold text-white shadow-md hover:bg-amber-600"
-              >
-                اعمال فیلترها ({filteredProducts.length} آگهی)
-              </button>
             </div>
           </div>
         </div>
