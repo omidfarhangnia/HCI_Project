@@ -60,7 +60,7 @@ export default function ProductGallery({ images, title }: ProductGalleryProps) {
         )}
       </div>
 
-      <div className="grid grid-cols-6 gap-3 sm:grid-cols-4">
+      <div className="grid grid-cols-4 gap-3">
         {safeImages.map((_, index) => {
           const isSelected = currentIndex === index;
           return (
