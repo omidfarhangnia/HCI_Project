@@ -9,6 +9,7 @@ import CheckCircleRoundedIcon from "@mui/icons-material/CheckCircleRounded";
 import { SignupFormData } from "../page";
 import type { Dispatch, SetStateAction } from "react";
 import { useToast } from "@/components/Toast/Toast";
+import { useConfetti } from "@/components/Confetti/Confetti";
 
 type PasswordDataProps = {
   updateFieldAction: (field: keyof SignupFormData, value: string) => void;
@@ -63,6 +64,7 @@ export default function PasswordData({
 
   const router = useRouter();
   const { showToast } = useToast();
+  const { fireConfetti } = useConfetti();
 
   const passwordError = validatePassword(formData.password || "");
 
@@ -86,6 +88,7 @@ export default function PasswordData({
     try {
       await new Promise((resolve) => setTimeout(resolve, 800));
       showToast("حساب کاربری شما با موفقیت ساخته شد!", "success");
+      fireConfetti();
       router.push("/dashboard");
     } catch {
       showToast("خطایی در ثبت‌ نام رخ داد. لطفاً دوباره تلاش کنید.", "error");
