@@ -3,6 +3,7 @@ import { Vazirmatn } from "next/font/google";
 import "./globals.css";
 import StoreProvider from "@/lib/StoreProvider";
 import { ToastProvider } from "@/components/Toast/Toast";
+import { ConfettiProvider } from "@/components/Confetti/Confetti";
 
 const vazir = Vazirmatn({
   subsets: ["arabic", "latin"],
@@ -21,7 +22,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="fa" dir="rtl" className={vazir.variable}>
       <body className="min-h-full flex flex-col font-vazir bg-background text-foreground antialiased">
         <StoreProvider>
-          <ToastProvider>{children}</ToastProvider>
+          <ToastProvider>
+            <ConfettiProvider>{children}</ConfettiProvider>
+          </ToastProvider>
         </StoreProvider>
       </body>
     </html>
