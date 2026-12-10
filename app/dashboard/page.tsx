@@ -24,9 +24,9 @@ const dashboardNavigationCards = [
   },
   {
     id: "my-ads",
-    title: "آگهی‌ها و جستجوهای ذخیره‌شده",
+    title: "آگهی‌های ثبت شده و نشان شده",
     description:
-      "مدیریت نشان‌ شده‌ ها، علاقه‌ مندی‌ ها و جستجوهای ذخیره‌ شده برای دسترسی سریع.",
+      "مدیریت آگهی های ایجاد شده، علاقه‌ مندی‌ ها و نشان‌ شده‌ ها شده.",
     href: "/dashboard/my-ads",
     icon: BookmarkRoundedIcon,
     bgColor: "bg-purple-50 text-purple-700",
