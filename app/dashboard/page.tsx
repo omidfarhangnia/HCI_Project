@@ -23,11 +23,11 @@ const dashboardNavigationCards = [
     accentColor: "text-blue-600",
   },
   {
-    id: "wishlist",
+    id: "my-ads",
     title: "آگهی‌ها و جستجوهای ذخیره‌شده",
     description:
       "مدیریت نشان‌ شده‌ ها، علاقه‌ مندی‌ ها و جستجوهای ذخیره‌ شده برای دسترسی سریع.",
-    href: "/dashboard/wishlist",
+    href: "/dashboard/my-ads",
     icon: BookmarkRoundedIcon,
     bgColor: "bg-purple-50 text-purple-700",
     borderColor: "hover:border-purple-300",

@@ -9,6 +9,7 @@ import AdPreviewStep from "./steps/AdPreviewStep";
 import { useToast } from "../Toast/Toast";
 import { useRouter } from "next/navigation";
 import { useConfetti } from "../Confetti/Confetti";
+import { addOwnedListing } from "@/components/My-Ads/listings";
 
 const steps = [
   { title: "اطلاعات آگهی", description: "عنوان، توضیحات و تصاویر" },
@@ -55,9 +56,18 @@ export default function PostAdWizard({ userCity = "" }: PostAdWizardProps) {
 
     fireConfetti();
     showToast("کالات با موفقیت ثبت شد", "success");
+    addOwnedListing({
+      id: crypto.randomUUID(),
+      title: formData.title,
+      description: formData.description,
+      city: formData.city,
+      price: Number(formData.price),
+      publishedAt: Date.now(),
+      status: "active",
+    });
 
     setTimeout(() => {
-      router.push("/dashboard");
+      router.push("/dashboard/my-ads");
     }, 1800);
   }
 
