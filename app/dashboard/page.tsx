@@ -111,7 +111,7 @@ export default function DashboardPage() {
           </p>
         </div>
 
-        <section className="md:mt-8">
+        <section className="mt-6 md:mt-8">
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
             {dashboardNavigationCards.map((card) => {
               const IconComponent = card.icon;
