@@ -8,7 +8,7 @@ export const landingData = {
     search: "/search",
     login: "/login",
     signup: "/signup",
-    createListing: "/listings/new",
+    createListing: "/dashboard/post-ad",
     saved: "/saved",
   },
   header: {
